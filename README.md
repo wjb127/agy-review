@@ -1,5 +1,7 @@
 # agy-review
 
+> Part of [**claude-skills**](https://github.com/wjb127/claude-skills) — install everything with `/plugin marketplace add wjb127/claude-skills`
+
 **Claude Code skill that gets your git diff reviewed by Gemini 3.1 Pro — independent second-opinion code review.**
 
 **git diff를 Gemini 3.1 Pro에게 독립 검수 요청하는 Claude Code 스킬 — 세컨드 오피니언 코드 리뷰.**
